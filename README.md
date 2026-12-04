@@ -61,7 +61,7 @@ ECE improved from 0.144 to 0.120 after calibration, and MCE (the single-worst-bi
 |---|---|---|---|
 | Classifier (per document) | ≥ 0.70 | 92.0% | 85.1% |
 | Classifier (per document) | ≥ 0.90 | 81.8% | 89.0% |
-| Extractor (per field) | ≥ 0.90 | 62.6% | 90.4% |
+| Extractor (per word, all 8,356 FUNSD test words incl. `O`) | ≥ 0.90 | 62.6% | 90.4% |
 
 Raising the confidence bar trades auto-approval volume for precision — the concrete lever a human-in-the-loop review process would tune, independently for whole-document classification and for individual extracted fields.
 
