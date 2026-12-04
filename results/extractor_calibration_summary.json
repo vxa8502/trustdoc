@@ -1,12 +1,12 @@
 {
   "model_revision": "90a46a744b2a5ff2420d3470cc7251545b1808e0",
   "n_words": 8356,
-  "temperature": 1.0807493925094604,
+  "temperature": 1.08074951171875,
   "test_accuracy": 0.8429870751555768,
-  "ece_before": 0.048787356282518846,
-  "mce_before": 0.16863316297531128,
-  "ece_after": 0.039013690144437035,
-  "mce_after": 0.07763397693634033,
+  "ece_before": 0.04878737264597685,
+  "mce_before": 0.16863536834716797,
+  "ece_after": 0.03901365974649619,
+  "mce_after": 0.07763248682022095,
   "threshold_report": [
     {
       "threshold": 0.5,
@@ -301,6 +301,310 @@
       "auto_approve_rate": 0.056007659167065585,
       "precision": 0.9658119658119658,
       "n_auto_approved": 468
+    },
+    {
+      "threshold": 0.99,
+      "auto_approve_rate": 0.0,
+      "precision": null,
+      "n_auto_approved": 0
+    }
+  ],
+  "n_predicted_fields": 6120,
+  "field_accuracy": 0.8622549019607844,
+  "field_threshold_report": [
+    {
+      "threshold": 0.5,
+      "auto_approve_rate": 0.9658496732026144,
+      "precision": 0.8807308408052783,
+      "n_auto_approved": 5911
+    },
+    {
+      "threshold": 0.51,
+      "auto_approve_rate": 0.961437908496732,
+      "precision": 0.8829027872195785,
+      "n_auto_approved": 5884
+    },
+    {
+      "threshold": 0.52,
+      "auto_approve_rate": 0.9573529411764706,
+      "precision": 0.8842805939580133,
+      "n_auto_approved": 5859
+    },
+    {
+      "threshold": 0.53,
+      "auto_approve_rate": 0.9527777777777777,
+      "precision": 0.885439890241811,
+      "n_auto_approved": 5831
+    },
+    {
+      "threshold": 0.54,
+      "auto_approve_rate": 0.9468954248366013,
+      "precision": 0.8885245901639345,
+      "n_auto_approved": 5795
+    },
+    {
+      "threshold": 0.55,
+      "auto_approve_rate": 0.9408496732026144,
+      "precision": 0.890934352205627,
+      "n_auto_approved": 5758
+    },
+    {
+      "threshold": 0.56,
+      "auto_approve_rate": 0.9348039215686275,
+      "precision": 0.8926761055759482,
+      "n_auto_approved": 5721
+    },
+    {
+      "threshold": 0.5700000000000001,
+      "auto_approve_rate": 0.928921568627451,
+      "precision": 0.8960422163588391,
+      "n_auto_approved": 5685
+    },
+    {
+      "threshold": 0.58,
+      "auto_approve_rate": 0.9236928104575164,
+      "precision": 0.8991685830532461,
+      "n_auto_approved": 5653
+    },
+    {
+      "threshold": 0.59,
+      "auto_approve_rate": 0.9196078431372549,
+      "precision": 0.9012082444918266,
+      "n_auto_approved": 5628
+    },
+    {
+      "threshold": 0.6,
+      "auto_approve_rate": 0.9165032679738562,
+      "precision": 0.9026564449991086,
+      "n_auto_approved": 5609
+    },
+    {
+      "threshold": 0.61,
+      "auto_approve_rate": 0.9119281045751634,
+      "precision": 0.9037806844651496,
+      "n_auto_approved": 5581
+    },
+    {
+      "threshold": 0.62,
+      "auto_approve_rate": 0.9083333333333333,
+      "precision": 0.9046591113509624,
+      "n_auto_approved": 5559
+    },
+    {
+      "threshold": 0.63,
+      "auto_approve_rate": 0.903921568627451,
+      "precision": 0.9067245119305857,
+      "n_auto_approved": 5532
+    },
+    {
+      "threshold": 0.64,
+      "auto_approve_rate": 0.8983660130718955,
+      "precision": 0.9092397235358312,
+      "n_auto_approved": 5498
+    },
+    {
+      "threshold": 0.65,
+      "auto_approve_rate": 0.8923202614379085,
+      "precision": 0.9110053103827138,
+      "n_auto_approved": 5461
+    },
+    {
+      "threshold": 0.66,
+      "auto_approve_rate": 0.8866013071895424,
+      "precision": 0.9115370438628824,
+      "n_auto_approved": 5426
+    },
+    {
+      "threshold": 0.67,
+      "auto_approve_rate": 0.8828431372549019,
+      "precision": 0.9122709605774569,
+      "n_auto_approved": 5403
+    },
+    {
+      "threshold": 0.6799999999999999,
+      "auto_approve_rate": 0.8763071895424837,
+      "precision": 0.9138541860898751,
+      "n_auto_approved": 5363
+    },
+    {
+      "threshold": 0.69,
+      "auto_approve_rate": 0.8717320261437909,
+      "precision": 0.9143392689784442,
+      "n_auto_approved": 5335
+    },
+    {
+      "threshold": 0.7,
+      "auto_approve_rate": 0.8665032679738562,
+      "precision": 0.9149537997359984,
+      "n_auto_approved": 5303
+    },
+    {
+      "threshold": 0.71,
+      "auto_approve_rate": 0.8609477124183007,
+      "precision": 0.9168722717783261,
+      "n_auto_approved": 5269
+    },
+    {
+      "threshold": 0.72,
+      "auto_approve_rate": 0.8555555555555555,
+      "precision": 0.9169213139801375,
+      "n_auto_approved": 5236
+    },
+    {
+      "threshold": 0.73,
+      "auto_approve_rate": 0.8496732026143791,
+      "precision": 0.9175,
+      "n_auto_approved": 5200
+    },
+    {
+      "threshold": 0.74,
+      "auto_approve_rate": 0.8433006535947712,
+      "precision": 0.9192017050959116,
+      "n_auto_approved": 5161
+    },
+    {
+      "threshold": 0.75,
+      "auto_approve_rate": 0.8383986928104575,
+      "precision": 0.920483336581563,
+      "n_auto_approved": 5131
+    },
+    {
+      "threshold": 0.76,
+      "auto_approve_rate": 0.828921568627451,
+      "precision": 0.92193968066233,
+      "n_auto_approved": 5073
+    },
+    {
+      "threshold": 0.77,
+      "auto_approve_rate": 0.8218954248366013,
+      "precision": 0.9232604373757455,
+      "n_auto_approved": 5030
+    },
+    {
+      "threshold": 0.78,
+      "auto_approve_rate": 0.8155228758169935,
+      "precision": 0.9240633139651373,
+      "n_auto_approved": 4991
+    },
+    {
+      "threshold": 0.79,
+      "auto_approve_rate": 0.8058823529411765,
+      "precision": 0.9245742092457421,
+      "n_auto_approved": 4932
+    },
+    {
+      "threshold": 0.8,
+      "auto_approve_rate": 0.7975490196078432,
+      "precision": 0.925220241753739,
+      "n_auto_approved": 4881
+    },
+    {
+      "threshold": 0.81,
+      "auto_approve_rate": 0.7861111111111111,
+      "precision": 0.9272500519642486,
+      "n_auto_approved": 4811
+    },
+    {
+      "threshold": 0.8200000000000001,
+      "auto_approve_rate": 0.7746732026143791,
+      "precision": 0.92723054207973,
+      "n_auto_approved": 4741
+    },
+    {
+      "threshold": 0.8300000000000001,
+      "auto_approve_rate": 0.7584967320261438,
+      "precision": 0.9278328306764325,
+      "n_auto_approved": 4642
+    },
+    {
+      "threshold": 0.8400000000000001,
+      "auto_approve_rate": 0.7411764705882353,
+      "precision": 0.9287918871252204,
+      "n_auto_approved": 4536
+    },
+    {
+      "threshold": 0.8500000000000001,
+      "auto_approve_rate": 0.7241830065359477,
+      "precision": 0.9293772563176895,
+      "n_auto_approved": 4432
+    },
+    {
+      "threshold": 0.86,
+      "auto_approve_rate": 0.7016339869281045,
+      "precision": 0.9306008383791337,
+      "n_auto_approved": 4294
+    },
+    {
+      "threshold": 0.87,
+      "auto_approve_rate": 0.6787581699346406,
+      "precision": 0.9316321617717862,
+      "n_auto_approved": 4154
+    },
+    {
+      "threshold": 0.88,
+      "auto_approve_rate": 0.6583333333333333,
+      "precision": 0.931000248200546,
+      "n_auto_approved": 4029
+    },
+    {
+      "threshold": 0.89,
+      "auto_approve_rate": 0.6274509803921569,
+      "precision": 0.9307291666666667,
+      "n_auto_approved": 3840
+    },
+    {
+      "threshold": 0.9,
+      "auto_approve_rate": 0.5933006535947712,
+      "precision": 0.9308730377306527,
+      "n_auto_approved": 3631
+    },
+    {
+      "threshold": 0.91,
+      "auto_approve_rate": 0.5506535947712419,
+      "precision": 0.9308605341246291,
+      "n_auto_approved": 3370
+    },
+    {
+      "threshold": 0.9199999999999999,
+      "auto_approve_rate": 0.4947712418300654,
+      "precision": 0.9299867899603699,
+      "n_auto_approved": 3028
+    },
+    {
+      "threshold": 0.9299999999999999,
+      "auto_approve_rate": 0.4287581699346405,
+      "precision": 0.9245426829268293,
+      "n_auto_approved": 2624
+    },
+    {
+      "threshold": 0.94,
+      "auto_approve_rate": 0.35980392156862745,
+      "precision": 0.9250681198910081,
+      "n_auto_approved": 2202
+    },
+    {
+      "threshold": 0.95,
+      "auto_approve_rate": 0.2883986928104575,
+      "precision": 0.91671388101983,
+      "n_auto_approved": 1765
+    },
+    {
+      "threshold": 0.96,
+      "auto_approve_rate": 0.2142156862745098,
+      "precision": 0.8985507246376812,
+      "n_auto_approved": 1311
+    },
+    {
+      "threshold": 0.97,
+      "auto_approve_rate": 0.13480392156862744,
+      "precision": 0.88,
+      "n_auto_approved": 825
+    },
+    {
+      "threshold": 0.98,
+      "auto_approve_rate": 0.025,
+      "precision": 1.0,
+      "n_auto_approved": 153
     },
     {
       "threshold": 0.99,

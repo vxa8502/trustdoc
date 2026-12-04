@@ -10,7 +10,7 @@ fitted values for them.
 Reuses src/calibrate/* (fit_temperature, compute_ece/mce, threshold_report) instead of
 reimplementing the math -- the same functions the classifier's calibration already trusts.
 
-Usage: .venv/bin/python scripts/calibrate_extractor.py
+Usage: .venv/bin/python -m scripts.calibrate_extractor
 Writes: results/extractor_calibration_summary.json
 """
 import json
@@ -80,6 +80,16 @@ def main():
 
     rows = threshold_report(conf_after, correct_after)
 
+    # The pipeline only surfaces (and flags) words the model predicts as non-"O" -- see
+    # extract_fields(). `rows` above covers every word, "O" included, so it is a word-level
+    # number, not a per-field one. This second report restricts to the population the pipeline
+    # actually flags. Masked on the *predicted* label, never the true one: inference never sees
+    # the gold tag. Temperature stays fitted on all words, since the pipeline applies that same
+    # T before deciding which words are "O".
+    o_id = model.config.label2id["O"]
+    is_field = probs_after.argmax(axis=1) != o_id
+    field_rows = threshold_report(conf_after[is_field], correct_after[is_field])
+
     summary = {
         "model_revision": model_revision,
         "n_words": int(logits.shape[0]),
@@ -90,6 +100,9 @@ def main():
         "ece_after": ece_after,
         "mce_after": mce_after,
         "threshold_report": rows,
+        "n_predicted_fields": int(is_field.sum()),
+        "field_accuracy": float(correct_after[is_field].mean()),
+        "field_threshold_report": field_rows,
     }
     RESULTS_PATH.parent.mkdir(parents=True, exist_ok=True)
     RESULTS_PATH.write_text(json.dumps(summary, indent=2))
