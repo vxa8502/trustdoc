@@ -26,7 +26,8 @@ extraction:
   # had no confidence signal or calibration at all -- this closes that gap.
   temperature: 1.0807
   model_revision: 90a46a744b2a5ff2420d3470cc7251545b1808e0
-  # At this threshold: 62.6% auto-approval at 90.4% precision on the FUNSD test split, measured
-  # per word over all 8,356 words including `O` -- not per extracted field (see
-  # results/extractor_calibration_summary.json's threshold_report for the full curve).
+  # At this threshold, per extracted field (the 6,120 test words predicted non-"O", which is what
+  # the pipeline flags): 59.3% auto-approval at 93.1% precision, vs. 86.2% unflagged accuracy (see
+  # results/extractor_calibration_summary.json's field_threshold_report; threshold_report there is
+  # the all-words curve, "O" included).
   confidence_threshold: 0.9
