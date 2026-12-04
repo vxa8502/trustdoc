@@ -1,6 +1,6 @@
 # TrustDoc — A Document AI Trust Layer
 
-Classifies documents, extracts key fields, and — the actual point of the project — calibrates *both* the classifier's and the extractor's confidence, independently, so low-confidence predictions get routed to a human reviewer instead of shipped as fact. This is the same trust-layer pattern used in production document-processing platforms (e.g. Instabase): don't just predict, know when not to trust the prediction.
+Classifies documents, extracts key fields, and — the actual point of the project — calibrates *both* the classifier's and the extractor's confidence, independently, so low-confidence predictions get flagged for human review instead of shipped as fact. This is the same trust-layer pattern used in production document-processing platforms (e.g. Instabase): don't just predict, know when not to trust the prediction.
 
 ## Results
 
